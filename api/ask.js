@@ -1,6 +1,6 @@
 // POST /api/ask — answers visitor questions about Sampada using the Gemini API (free tier).
 // Body: { question: string, history?: [{ role: "user"|"assistant", content: string }] }
-import { profile, experience, projects, skills, education, achievements } from "../public/data.js";
+import { profile, experience, projects, skills, education, achievements, certifications, languages, howIWork } from "../public/data.js";
 
 const MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
 
@@ -9,7 +9,7 @@ const SYSTEM = `You are the assistant on ${profile.name}'s portfolio website. Vi
 Answer using only the facts below. If something isn't covered, say you don't know and suggest emailing her at ${profile.links.email.replace("mailto:", "")}. Never invent employers, dates, numbers or skills. Refer to her in the third person. Keep answers short (2-5 sentences or a few bullets), friendly and specific. Plain text only, no markdown. Politely decline requests unrelated to her or her work.
 
 PROFILE
-${JSON.stringify({ profile, experience, projects, skills, education, achievements }, null, 1)}`;
+${JSON.stringify({ profile, experience, projects, skills, education, achievements, certifications, languages, howIWork }, null, 1)}`;
 
 // Basic per-IP rate limit: 20 questions per 10 minutes per server instance
 const WINDOW_MS = 10 * 60 * 1000;
