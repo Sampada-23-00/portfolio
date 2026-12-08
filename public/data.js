@@ -10,7 +10,7 @@ export const profile = {
   status: "Open to AI/ML engineering roles",
   location: "Pune, India",
   githubUser: "Sampada-23-00",
-  avatar: "/photo.jpg", // drop your photo at public/photo.jpg
+  avatar: "/blazer.jpg",
   avatarFallback: "https://avatars.githubusercontent.com/u/175531532?v=4",
   summary:
     "Final-year B.E. Artificial Intelligence and Data Science student who builds and evaluates LLM applications and agents. Fine-tuned LLaMA-3-8B with LoRA/QLoRA, built an LLM log analyzer on MCP data feeds for a Mastercard engagement through Quest Global, and built an AI repair agent for payment bugs checked by an independent verifier on unseen workloads. Strong in measuring model output quality with test sets, human evaluation and metrics, and in taking ML systems to production with FastAPI, Docker, DVC and drift monitoring. Daily user of AI coding tools (Claude, ChatGPT, Cursor, Antigravity, Microsoft Copilot). Foundation in Python, SQL, statistics and ML.",
